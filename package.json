@@ -10,7 +10,8 @@
   "main": "src/main.js",
   "types": "dist/main.d.ts",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "test": "node test/web-client.js"
   },
   "license": "MIT",
   "dependencies": {
@@ -18,6 +19,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.15.3",
+    "puppeteer-core": "^26.3.0",
     "typescript": "^5.8.3"
   }
 }
