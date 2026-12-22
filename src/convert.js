@@ -138,8 +138,7 @@ const getAnimationKey = (svgArray, verification, indexKey) => {
     const numColorValue = style.color[i];
     if (numColorValue >= 0 && numColorValue <= 255) {
       hexArray[i] = numColorValue.toString(16);
-    }
-    if (numColorValue < 0) {
+    } else if (numColorValue < 0) {
       hexArray[i] = "0";
     } else {
       hexArray[i] = "ff";
